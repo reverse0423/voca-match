@@ -1,0 +1,159 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Voca Match | 토익 실전반 단어시험</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f9f8;color:#172c27;font:16px/1.5 "Pretendard","Malgun Gothic",sans-serif;letter-spacing:-.035em}button,select{font:inherit;letter-spacing:inherit;color:inherit;cursor:pointer;background:white;border:1px solid #dfe6e3;border-radius:12px;padding:12px 18px;font-weight:650}button:hover,button:focus-visible,button.on{color:#007956;border-color:#009b6c;background:#effbf5}button:disabled{opacity:.45;cursor:default}svg{vertical-align:middle}nav,main{max-width:1120px;width:92%;margin:auto}header{background:white;border-bottom:1px solid #e4eae7}nav,.row,.between,.meta,nav button,.logo,.tag{display:flex;align-items:center;gap:10px}nav{height:74px;gap:34px}nav button,.plain{border:none;background:none;padding:0;border-radius:0}nav button{height:100%;color:#68766f;border-bottom:3px solid transparent;padding-top:3px}nav button.on,nav button:hover{background:none;color:#00855e;border-color:#00976b}.logo{font:bold 24px Arial;letter-spacing:-1.2px;margin-right:22px;cursor:pointer}.members{margin-left:auto;color:#586b64;font-size:14px;gap:0}.avatar{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#c8f1de;color:#075c46;font-weight:bold;border:2px solid white;margin-left:-5px}.a1{background:#ffe7a5;color:#815713}.a2{background:#d8e4ff;color:#395caa;margin-right:8px}
+main{padding:30px 0 48px}.hero{position:relative;overflow:hidden;display:flex;align-items:center;background:#d8f6e8;border-radius:22px;padding:30px 40px;min-height:183px}.hero>div{z-index:1}.tag{color:#007953;font:bold 14px Arial;letter-spacing:1.6px}h1,h2,h3,p{margin:0}h1{font-size:36px;letter-spacing:-.06em;margin:5px 0 12px}.meta{font-size:15px;color:#385d52;gap:8px;font-weight:550}.meta i{height:13px;width:1px;background:#9acaba;margin:0 7px}.art{position:absolute;right:1%;height:100%;width:auto;top:0}.between{justify-content:space-between}h2{font-size:23px;letter-spacing:-.05em}.section{margin:28px 0 14px}.muted,small{color:#65756f;font-size:14px}.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:11px}.dow{text-align:center;color:#62726b;font-size:15px;font-weight:bold}.day,.blank{height:99px;border-radius:14px}.blank{background:#eff3f1}.day{text-align:left;padding:13px 18px;position:relative;box-shadow:0 2px 3px #143b2405;transition:.15s}.day:hover{transform:translateY(-2px)}.day strong{font:700 23px Arial;letter-spacing:-.8px}.day .sub{display:flex;gap:9px;align-items:center;margin-top:11px;font-size:14px;color:#4d6059}.day b,.pill{background:#e7f7f0;color:#007951;font:bold 13px/1.7 Arial;padding:1px 8px;border-radius:6px;letter-spacing:0}.holiday{color:#d74b47;font-size:13px}.dot{width:22px;height:22px;border-radius:50%;border:1.5px solid #dce4e0;display:grid;place-items:center;font-size:13px}.focus{background:#ecfcf4;border:2px solid #00a66e;padding:12px 17px}.focus .dot,.done,.primary,.primary:hover{background:#00885e;color:white;border-color:#00885e}.primary:hover{background:#006f4e}.panel{background:white;padding:34px;border:1px solid #e0e7e3;border-radius:20px;margin:20px auto}.narrow{max-width:760px;margin:25px auto}.center{text-align:center}.profiles{display:flex;gap:16px;margin:32px 0 10px}.profiles button{flex:1;padding:30px 0;font-size:20px}.profiles .avatar{margin:0 auto 14px;width:62px;height:62px;font-size:24px}progress{width:100%;height:9px;accent-color:#009969;margin:15px 0 24px}.choice{display:flex;width:100%;gap:15px;align-items:center;margin:9px 0;text-align:left;font-size:17px}.choice span{border-radius:7px;background:#eff3f1;padding:2px 10px}.choice.on span{background:#00885e;color:white}.prompt{margin:15px 0 25px;font-size:30px;overflow-wrap:anywhere}.summary{display:flex;justify-content:space-around;align-items:center;margin:20px 0}.summary strong{display:block;font-size:30px}.green{color:#00855e}.bad{color:#ce4343}table{width:100%;border-collapse:collapse;text-align:left}td,th{padding:14px 10px;border-bottom:1px solid #e6ebe8}th{font-size:14px;color:#677770;background:#f7faf8}.winner{background:#effbf4;color:#007951;font-weight:bold}.notice{margin:15px auto;color:#ac471d}.actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}select{appearance:none;padding-right:35px;background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16'%3E%3Cpath d='M3 6L8 11L13 6' fill='none' stroke='%23243c34' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 12px center}
+@media(max-width:950px){.art{right:-7%;height:85%;top:8%}.grid{gap:6px}.day{padding:8px}.day .sub{gap:4px;font-size:13px;flex-wrap:wrap}.day b{padding:0 4px}.holiday{font-size:12px}.dot:empty{display:none}}
+@media(max-width:740px){nav{gap:15px;height:62px}.logo{font-size:19px;margin:0}.members,.art,.blank,.dow{display:none}.hero,.panel{padding:20px}.hero{min-height:0}h1{font-size:26px}.meta{font-size:13px;flex-wrap:wrap}.grid{grid-template-columns:repeat(2,1fr)}.day{padding:12px;height:110px}.day strong{font-size:19px}.day strong:after{content:attr(data-week);font-size:13px}.between{flex-wrap:wrap}.profiles{gap:5px}.profiles button{font-size:16px}.panel{overflow:auto}td,th{padding:10px 5px;font-size:14px}nav button{font-size:14px}nav button svg{display:none}.summary strong{font-size:22px}}
+
+.clock{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:700;color:#007750;background:#e9faf1;border-radius:12px;padding:6px 14px}
+.clock b{font:700 27px/1.25 Arial;font-variant-numeric:tabular-nums;letter-spacing:0}
+.clock.urgent{color:#b52728;background:#ffeded}
+.testhead{position:sticky;top:0;background:white;padding:8px 0;z-index:3}
+.quiz{margin:0 auto;max-width:780px}.quiz .panel{padding:12px 28px 20px;margin:10px 0}
+.quiz progress{margin:4px 0 12px}.quiz .prompt{margin:10px 0 20px}.quiz .choice{margin:7px 0;padding:10px 16px}
+.quiz .choice:hover:not(:focus){background:white;color:inherit;border-color:#dfe6e3}
+.quiz .choice:active{background:#e7f9f0!important}
+@media(max-height:800px){main:has(.quiz){padding-top:10px}.quiz .choice{padding:7px 14px}.quiz .prompt{font-size:26px;margin:6px 0 12px}.quiz .panel{margin:5px 0;padding-top:5px}}
+
+.chartScroll,.recordTable{overflow:auto}.bars{min-width:700px;display:grid;grid-template-columns:repeat(15,1fr);gap:8px;text-align:center;padding:38px 0 0}.track{height:100px;position:relative;width:55%;max-width:36px;margin:0 auto 8px;background:#f1f5f3;border-radius:6px}.track div{position:absolute;bottom:0;width:100%;border-radius:6px;background:#12a577}.track b{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);font-size:14px;padding-bottom:3px;color:#00694c}
+.reportCard{padding:25px 32px}.reportCard .summary{margin:20px 0 28px;padding:18px 0;background:#f3faf7;border-radius:14px;font-size:15px}.reportCard .summary>div{flex:1}.recordTable{padding:14px 20px}.recordTable table{min-width:760px}.recordTable td{vertical-align:top}.recordTable td:last-child{width:41%}summary{cursor:pointer;color:#007951;font-weight:bold}.attempt{display:flex;justify-content:space-between;gap:9px;padding:10px 0 2px;font-size:14px}.attempt b{min-width:45px;text-align:right}.people button{padding:9px 19px}
+@media(max-width:600px){nav{gap:10px}.logo{font-size:15px;gap:3px}.logo svg{width:24px}.reportCard{padding:16px}.reportCard .summary{font-size:13px}.reportCard .summary strong{font-size:18px}.people button{padding:8px 13px}}
+</style>
+<header hidden><nav><div class="logo" onclick="home()"><svg width="36" height="36" viewBox="0 0 40 40"><rect x="3" y="7" width="25" height="30" rx="6" fill="#8ce1b3" transform="rotate(-13 15 20)"/><rect x="11" y="3" width="26" height="32" rx="6" fill="#00875c" transform="rotate(9 23 20)"/><path d="m17 18 5 6 10-11" stroke="white" fill="none" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Voca Match</div><button id="schedule" onclick="home()"></button><button id="board" onclick="rank(day)"></button><button id="personal" onclick="records()">개인 기록</button><div class="row members"><span class="avatar">강</span><span class="avatar a1">김</span><span class="avatar a2">이</span>참여자 3명</div></nav></header>
+<main></main>
+<template id="banner"><section class="hero"><div><div class="tag">TOEIC VOCABULARY</div><h1>토익 실전반 단어시험</h1><div class="meta"><span id="cal"></span>2026. 12. 24 – 2027. 01. 13<i></i>15일간<i></i>30문항 · 1분 20초</div></div>
+<svg class="art" viewBox="0 0 445 190" aria-hidden="true"><defs><pattern id="checks" width="32" height="32" patternUnits="userSpaceOnUse"><path fill="#99dfbb" d="M0 0h16v16H0zM16 16h16v16H16z"/></pattern></defs>
+<path d="M0 159Q144 149 228 106T462 78V190H0" fill="url(#checks)" opacity=".44"/>
+<ellipse cx="243" cy="169" rx="115" ry="7" fill="#80d7aa"/>
+<g stroke="#133e32" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+<g fill="#ffda52" stroke-width="2.5"><path d="M102 34q3 15 15 16-12 3-15 16-3-14-15-16 13-2 15-16Z"/><path d="M359 108q3 14 14 15-12 3-14 15-2-13-14-15 12-2 14-15Z"/></g>
+<path d="M83 101h59M106 115h28M132 39h29M54 86h51" stroke="#48b88a"/>
+<path d="M203 109q-25 43-55 24M244 111q22 3 36 31" fill="none" stroke-width="11"/>
+<g fill="#00aa70"><path d="M152 124l-8 22-19-7q-14-7-7-24 7-16 21-12 6 1 4 16Z"/><path d="M269 139l20-10 8 10q21-14 28 8l-41 19Z"/></g>
+<path d="M135 104q-18 9-17 29m164 28 41-18m-20-5 3 5m-9-2 3 5" stroke="#fff" stroke-width="3"/>
+<path d="M182 75q-17-19-34 0" fill="none" stroke-width="8"/><circle cx="145" cy="80" r="11" fill="white"/>
+<g transform="rotate(12 228 82)"><rect x="171" y="24" width="111" height="105" rx="10" fill="#009c69"/><path d="M182 18h90q8 0 8 8v91H181q-8 0-8-8V29q0-11 9-11Z" fill="#fffdf2"/><path d="M186 18v99m-12-7q0-6 10-6h95" fill="none"/><path d="M179 113h95" stroke-width="1.5" stroke="#65907a"/><g stroke="none" fill="#133e32"><ellipse cx="221" cy="57" rx="4" ry="8"/><ellipse cx="256" cy="57" rx="4" ry="8"/></g><path d="M231 69q8 13 16-1" fill="none"/><path d="M208 71h7m46 0h6" stroke="#ffa08a" stroke-width="6"/></g>
+<path d="M284 81q21 20 34-6" fill="none" stroke-width="8"/>
+<g transform="rotate(32 327 66)"><path fill="#ffcc39" d="M318 15h18v86l-9 21-9-21Z"/><path fill="#ff8f79" d="M318 29V15q0-8 9-8t9 8v14Z"/><path d="M318 33h18M327 39v58" stroke-width="2"/><path fill="#fff4d6" d="M318 101h18l-9 21Z"/><path d="M325 116h4l-2 6Z"/></g><path fill="white" d="M307 75q-3-11 7-14l11 4q7 2 4 8l-5 10q-11 8-17-8Z"/>
+<path d="m373 47 13-9m-12 23 18-1" stroke="#009968"/></g></svg></section></template>
+<script>
+const SERVER = 'https://voca-match-api.reverse0423.workers.dev'
+let token='',data=[],names=[]
+const api=(path,options={})=>fetch(SERVER.replace(/\/+$/,'')+path,{...options,headers:{...options.headers,Authorization:'Bearer '+token}})
+const main=document.querySelector('main'),dates=[]
+const icon=p=>'<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="'+p+'"/></svg>'
+const calendar=icon('M4 5h16q1 0 1 1v14H3V6q0-1 1-1M7 3v4m10-4v4M3 10h18')
+schedule.innerHTML=calendar+'시험 일정'
+board.innerHTML=icon('M7 4h10v5q0 6-5 6t-5-6ZM7 6H3q0 6 5 6m9-6h4q0 6-5 6m-4 3v5m-4 0h8')+'순위표'
+for(let i=24;dates.length<15;i++){let d=new Date(2026,11,i);if(d.getDay()%6)dates.push(d)}
+const fmt=i=>(dates[i].getMonth()+1)+'월 '+dates[i].getDate()+'일', week=i=>'일월화수목금토'[dates[i].getDay()],label=i=>fmt(i)+' ('+week(i)+') · '+(i+3)+'일차',esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+let day=Math.min(14,dates.filter(d=>d<new Date(new Date().setHours(0,0,0,0))).length),person,qs,at,rows=[],view='',timer,wrongOnly=false,err='',pending=[]
+function render(html,v){clearInterval(timer);if(v!=='test')clearInterval(ticker);view=v;document.getElementById('personal').className=v==='records'?'on':'';schedule.className=['rank','records'].includes(v)?'':'on';board.className=v==='rank'?'on':'';main.innerHTML=html;window.scrollTo(0,0)}
+function leave(){if(view!=='test')return true;if(expired())return false;let yes=confirm('시험을 나가면 현재 답안이 사라집니다. 나갈까요?');return !expired()&&yes}
+async function refresh(){
+ try{for(;;){let payload=pending[0];let res=await api('/scores',payload?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)}:{});if(!res.ok)throw Error();let result=await res.json();rows=result.rows;attempts=result.attempts;if(payload&&pending[0]===payload)pending.shift();if(!pending.length)break}err=''}catch{err=pending.length?'점수 저장 대기 중입니다. 이 창에서 다시 시도해 주세요.':'순위 정보를 불러오지 못했습니다.'}
+ document.querySelectorAll('.notice').forEach(n=>n.innerHTML=err?err+' <button onclick="sync()">다시 시도</button>':'')
+}
+async function sync(){await refresh();if(view==='rank')standings();if(view==='home')grid();if(view==='records')drawRecords()}
+function home(){if(!leave())return;render(banner.innerHTML+'<div class="between section"><h2>시험 날짜 선택</h2><span class="muted">3일차 – 17일차</span></div><div class="grid" id="days"></div><div class="notice"></div>','home');cal.innerHTML=calendar;grid();sync()}
+function grid(){days.innerHTML=[...'월화수목금'].map(w=>'<div class="dow">'+w+'요일</div>').join('')+'<div class="blank"></div>'.repeat(3)+dates.map((d,i)=>{
+let holiday=i===1?'크리스마스':i===6?'신정':'',n=rows.filter(r=>r.day===i).length
+return `<button class="day ${i===day?'focus':''}" onclick="choose(${i})"><div class="between"><strong data-week=" (${week(i)})">${d.getMonth()+1}.${String(d.getDate()).padStart(2,'0')}</strong>${holiday?'<span class="holiday">'+holiday+'</span>':''}<span class="dot ${n===3?'done':''}">${n===3?'✓':n?n+'/3':i===day?'▶':''}</span></div><div class="sub"><b>${i+3}일차</b>${data[i].topic}</div></button>`}).join('')+'<div class="blank"></div>'.repeat(2)}
+function choose(i){day=i;render(`<div class="narrow"><button onclick="home()">시험 일정</button><div class="panel center"><p class="green">${label(i)} · ${data[i].topic}</p><h1>응시자를 선택하세요</h1><p class="muted">이름을 누르면 <b class="green">1분 20초</b>가 시작됩니다. 총 30문항입니다.<br>보기를 클릭하거나 숫자 1–5를 누르면 바로 다음 문제로 넘어갑니다.<br>시간이 끝나면 자동 제출되며 미응답은 오답으로 처리됩니다.</p><div class="profiles">${names.map((n,j)=>`<button onclick="start(${j})"><span class="avatar a${j}">${n[0]}</span>${n}<br><small>${rows.find(r=>r.day===day&&r.person===j)?.score!=null?'최고 '+rows.find(r=>r.day===day&&r.person===j).score+'점':'미응시'}</small></button>`).join('')}</div></div><div class="center"><button onclick="rank(day)">이날 순위 보기</button></div></div>`,'choose')}
+const shuffle=a=>{for(let i=a.length-1;i;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function start(j){person=j;at=0;wrongOnly=false;let w=data[day].words
+qs=shuffle(w.map((word,id)=>{
+let dir=Math.random()<.5?0:1
+if(w.some((a,i)=>i!==id&&a[dir]===word[dir]))dir=1-dir
+let opts=[id]
+for(let i of shuffle([...w.keys()])){
+if(opts.every(k=>w[k][0]!==w[i][0]&&!w[k][1].split(/; */).some(s=>w[i][1].split(/; */).includes(s))))opts.push(i)
+if(opts.length===5)break}
+return {id,dir,opts:shuffle(opts),ans:null}
+})).slice(0,30)
+started=performance.now();wall=Date.now();timedOut=false
+question();clearInterval(ticker);ticker=setInterval(tick,75)}
+let started,wall,ticker,elapsed,timedOut
+const points=n=>Math.round(n*100/30)
+const used=()=>Math.max(performance.now()-started,Date.now()-wall)
+function expired(){if(view!=='test')return true;if(used()<80000)return false;finish(true);return true}
+function tick(){
+ if(expired())return
+ const secs=Math.max(0,Math.ceil((80000-used())/1000))
+ const display=document.getElementById('remaining')
+ display.textContent='0'+Math.floor(secs/60)+':'+String(secs%60).padStart(2,'0')
+ display.parentElement.classList.toggle('urgent',secs<=10)
+}
+document.addEventListener('visibilitychange',tick)
+window.addEventListener('pageshow',tick)
+function question(){let q=qs[at],w=data[day].words
+render(`<div class="narrow quiz"><div class="between"><b>${label(day)} · ${names[person]}</b><button onclick="home()">나가기</button></div><div class="panel"><div class="between testhead"><b class="green">문제 ${at+1} / 30</b><div class="clock">남은 시간 <b role="timer" id="remaining">01:20</b></div></div><progress max="30" value="${at+1}"></progress><div class="center"><p class="muted">${q.dir?'뜻에 맞는 영어 표현':'영어 표현에 맞는 뜻'}을 고르세요.</p><h2 class="prompt">${esc(w[q.id][q.dir])}</h2></div>${q.opts.map((v,k)=>`<button class="choice ${v===q.ans?'on':''}" aria-pressed="${v===q.ans}" onclick="if(event.detail&lt;2)pick(${k})"><span>${k+1}</span>${esc(w[v][1-q.dir])}</button>`).join('')}<p class="muted center">클릭 또는 숫자 1–5로 선택하면 ${at===29?'바로 채점됩니다.':'다음 문제로 넘어갑니다.'}</p></div></div>`,'test');tick()}
+function pick(k){
+ if(expired())return
+ qs[at].ans=qs[at].opts[k]
+ if(at===29)finish(false)
+ else{at++;question()}
+}
+document.addEventListener('keydown',e=>{
+ if(view!=='test'||e.repeat||e.altKey||e.ctrlKey||e.metaKey)return
+ if(/^[1-5]$/.test(e.key)){e.preventDefault();pick(+e.key-1)}
+})
+function finish(timeout){
+ if(view!=='test')return
+ timedOut=timeout;elapsed=timeout?80:Math.min(80,used()/1000)
+ clearInterval(ticker)
+ const answers=qs.map(q=>[q.id,q.ans])
+ pending.push({day,person,answers,stamp:Date.now(),elapsed,id:Date.now().toString(36)+'-'+Math.random().toString(36).slice(2)});result();sync()
+}
+function result(){let right=qs.filter(q=>q.id===q.ans).length,w=data[day].words
+render(`<div class="panel center"><p class="green">${label(day)} · ${data[day].topic}</p><h2>${names[person]}님의 채점 결과</h2><p class="${timedOut?'bad':'green'}">${timedOut?'시간 종료 · 자동 제출':'제출 완료'} · ${elapsed.toFixed(1)}초 / 80초</p><div class="summary"><div>총점<strong class="green">${points(right)}점</strong></div><div>정답<strong>${right}개</strong></div><div>오답 <small>(미응답 ${qs.filter(q=>q.ans===null).length}개 포함)</small><strong class="bad">${30-right}개</strong></div></div><div class="actions"><button class="primary" onclick="rank(day)">다른 사람 결과 보기</button><button onclick="records(person)">내 기록 보기</button><button onclick="choose(day)">다시 응시하기</button></div><div class="notice">${err}</div></div><div class="between section"><h2>문항별 결과</h2><button onclick="wrongOnly=!wrongOnly;result()">${wrongOnly?'전체 보기':'오답만 보기'}</button></div><div class="panel"><table><thead><tr><th>번호</th><th>문제</th><th>내 답</th><th>정답</th><th>결과</th></tr></thead><tbody>${qs.map((q,i)=>{let ok=q.id===q.ans;return ok&&wrongOnly?'':`<tr><td>${i+1}</td><td>${esc(w[q.id][q.dir])}</td><td>${q.ans===null?'미응답':esc(w[q.ans][1-q.dir])}</td><td>${esc(w[q.id][1-q.dir])}</td><td class="${ok?'green':'bad'}">${ok?'O':'X'}</td></tr>`}).join('')}</tbody></table>${wrongOnly&&right===30?'모두 맞혔어요!':''}</div>`,'result')}
+function rank(i){if(!leave())return;day=i;render(`<div class="narrow"><div class="between"><h2>타임어택 순위표</h2><select aria-label="시험 날짜" onchange="rank(+this.value)">${dates.map((d,k)=>`<option value="${k}" ${k===i?'selected':''}>${label(k)}</option>`).join('')}</select></div><div class="panel" id="scores">기록 확인 중…</div><div class="notice"></div><div class="actions"><button onclick="home()">시험 일정</button><button class="primary" onclick="choose(day)">응시자 선택</button></div></div>`,'rank');sync();timer=setInterval(sync,10000)}
+function standings(){let list=names.map((name,j)=>({name,s:rows.find(r=>r.day===day&&r.person===j)?.score??-1})).sort((a,b)=>b.s-a.s),leaders=list.filter(x=>x.s===list[0].s&&x.s>=0),n=list.filter(x=>x.s>=0).length
+scores.innerHTML=`<div class="center"><p class="green">${data[day].topic} · ${n}/3명 응시</p><h2 style="margin:12px 0 25px">${!n?'첫 응시를 기다리고 있어요':(n<3?'현재 ':'')+(leaders.length>1?'공동 ':'')+'1위 · '+leaders.map(x=>x.name).join(', ')}</h2></div><table><tr><th>순위</th><th>이름</th><th>정답 수</th><th>최고점</th></tr>${list.map(x=>`<tr class="${leaders.includes(x)?'winner':''}"><td>${x.s<0?'–':list.findIndex(y=>y.s===x.s)+1+'위'}</td><td>${x.name}</td><td>${x.s<0?'–':Math.round(x.s*0.3)+' / 30'}</td><td>${x.s<0?'미응시':x.s+'점'}</td></tr>`).join('')}</table><p class="muted section">날짜별 최고점 기준 · 동점은 공동 순위 · 10초마다 갱신</p>`}
+let attempts=[],selected=0
+function records(p=person??selected){
+ if(!leave())return
+ selected=p
+ render(`<div class="between section"><h2>개인 기록</h2><div class="actions people">${names.map((n,i)=>`<button class="${i===p?'on':''}" aria-pressed="${i===p}" onclick="records(${i})">${n}</button>`).join('')}</div></div><div class="notice"></div><div id="report">기록을 불러오는 중…</div>`,'records')
+ sync()
+}
+function drawRecords(){
+ const p=selected
+ const daysList=dates.map((_,i)=>{
+ const entries=attempts.filter(a=>a.person===p&&a.day===i)
+ const best=rows.find(r=>r.person===p&&r.day===i)?.score
+ return {i,entries,best}
+ })
+ const done=daysList.filter(d=>d.best!=null)
+ const avg=done.length?(done.reduce((v,d)=>v+d.best,0)/done.length).toFixed(1)+'점':'–'
+ const high=done.length?Math.max(...done.map(d=>d.best))+'점':'–'
+ const dateText=t=>new Date(t).toLocaleString('ko-KR',{year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hour12:false})
+ const detail=a=>`<div class="attempt"><span>${a.kind==='old'?'기존 최고점':a.kind==='code'?'결과 코드로 가져옴':dateText(a.stamp)}</span><span>${a.elapsed==null?'':Number(a.elapsed).toFixed(1)+'초 · '}${Math.round(a.score*.3)}/30</span><b>${a.score}점</b></div>`
+ document.getElementById('report').innerHTML=`
+ <section class="panel reportCard"><h3>${names[p]}님의 성적</h3>
+ <div class="summary center"><div>응시 일수<strong>${done.length} / 15일</strong></div><div>일별 최고점 평균<strong class="green">${avg}</strong></div><div>최고점<strong>${high}</strong></div></div>
+ <div class="between"><b>일별 최고점</b><small>100점 만점 · 미응시일은 평균에서 제외</small></div>
+ <div class="chartScroll"><div class="bars">${daysList.map(({i,best})=>`<div class="column"><div class="track"><div style="height:${best??0}%"><b>${best??'–'}</b></div></div><small>${dates[i].getMonth()+1}.${dates[i].getDate()}</small></div>`).join('')}</div></div></section>
+ <div class="between section"><h2>날짜별 점수표</h2><small>응시 기록을 펼치면 각 회차의 점수와 풀이 시간을 볼 수 있어요.</small></div>
+ <section class="panel recordTable"><table><thead><tr><th>시험일</th><th>단원</th><th>정답 수</th><th>최고점</th><th>응시 기록</th></tr></thead><tbody>
+ ${daysList.map(({i,entries,best})=>`<tr><td>${fmt(i)} (${week(i)})</td><td>${i+3}일차 · ${data[i].topic}</td><td>${best==null?'–':Math.round(best*.3)+' / 30'}</td><td class="green"><b>${best==null?'–':best+'점'}</b></td><td>${entries.length?`<details><summary>기록 ${entries.length}건</summary>${entries.slice().reverse().map(detail).join('')}</details>`:'<small>미응시</small>'}</td></tr>`).join('')}</tbody></table></section>`
+}
+
+main.innerHTML='<form id="loginForm" class="panel center" style="max-width:460px;margin-top:10vh"><h1 class="green">Voca Match</h1><p>토익 실전반 단어시험 · 30문항 · 80초</p><input required type="password" aria-label="스터디 비밀번호" placeholder="스터디 비밀번호" autocomplete="current-password" style="width:100%;margin:24px 0 14px;padding:14px;border:1px solid #abc9bc;border-radius:12px;font-size:16px"><button class="primary" style="width:100%">입장하기</button><div class="notice" role="alert"></div></form>'
+document.getElementById('loginForm').onsubmit=async function(e){
+ e.preventDefault()
+ const message=this.querySelector('.notice')
+ message.textContent='연결 중…'
+ try{
+ token=encodeURIComponent(this.querySelector('input').value)
+ const response=await api('/quiz')
+ const info=await response.json()
+ if(!response.ok){message.textContent=info.error||'서버 설정을 확인하세요.';return}
+ const check=await api('/scores')
+ if(!check.ok){message.textContent='D1 연결과 두 테이블 생성을 확인하세요.';return}
+ data=info.data;names=info.names
+ document.querySelector('header').hidden=false
+ home()
+ }catch{message.textContent='연결 실패 · index.html의 Worker 주소와 배포 상태를 확인하세요.'}
+}
+</script></html>
